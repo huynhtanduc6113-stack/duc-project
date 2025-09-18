@@ -1,0 +1,176 @@
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    /* chia đều 3 phần */
+    align-items: center;
+    /* căn giữa theo chiều dọc */
+    background-color: #4a9eda;
+    color: #fff;
+    padding: 6px 20px;
+    font-size: 14px;
+}
+
+.topbar a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+.topbar a:hover {
+    text-decoration: underline;
+    transition: all 1.5s ease;
+}
+
+.topbar-left a {
+    margin-right: 8px;
+    /* các icon cách nhau */
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background: #fff;
+}
+
+/* mỗi phần chiếm 1/3 */
+.header>div {
+    flex: 1;
+}
+
+/* căn logo ở giữa */
+.logo {
+    width: 0 auto;
+    height: 0 auto;
+}
+
+/* căn icon sang phải */
+.icon {
+    text-align: right;
+    padding-right: 10rem;
+}
+
+.menu {
+    padding-left: 10rem;
+}
+
+.menu i,
+.menu span {
+    margin-right: 5px;
+}
+
+.brands {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 15px;
+}
+
+.brands>.b1 {
+    margin-right: 15px;
+}
+
+.brands>.b4 {
+    margin-left: 15px;
+}
+
+.row {
+    border-radius: 9px;
+}
+
+.back {
+    background-image: url(https://peeboo.wpbingosite.com/wp-content/uploads/2022/08/back-11.jpg);
+}
+
+.word {
+    font-size: 30px;
+    line-height: 1;
+    margin: 0;
+    padding: 0;
+}
+
+.fw-bold {
+    margin-top: 50px;
+    margin-left: 15px;
+}
+
+.col-3>img {
+    width: 100%;
+    height: auto;
+}
+
+.fw-bold {
+    font-size: 20px;
+}
+
+.container-xl>.d-flex>.fw-bold:first-child {
+    width: 129.89px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    background-color: #E2F6F4;
+    border-radius: 25px;
+}
+
+.container-xl .row .col-3 .content h3 {
+    font-size: 16px;
+    text-align: center;
+    list-style-type: none;
+    text-decoration: none;
+}
+
+.container-xl .row .col-3 .content h3 a {
+    text-decoration: none;
+    color: black;
+}
+
+.container-xl .row .col-3 .content .price span {
+    color: #E92878;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.container-xl .row .col-3 .content .price img {
+    width: 30px;
+    height: 30px;
+}
+
+.d-flex .fw-bold {
+    font-size: 30px;
+}
+
+.container-xl .row .col-4>img {
+    max-width: 160px;
+    height: auto;
+}
+
+.container-md .row .col-4 .content .price>img {
+    width: 15px;
+    height: 15px;
+}
+
+.container-md .row .col-4>.content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    max-width: 400px;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.border-dashed {
+    border-style: dashed !important;
+}
+
+.border-dotted {
+    border-style: dotted !important;
+}
+
+.blog .content a:hover {
+    color: #E92878 !important;
+    transition: all 0.3s ease;
+}
